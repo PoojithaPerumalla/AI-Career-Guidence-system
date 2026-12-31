@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Build
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Personal student data
+Student_Results/
+student_*_raw.json
+
+# Executables
+powershell.exe
+
+# OS files
+.DS_Store
+Thumbs.db

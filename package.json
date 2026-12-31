@@ -1,0 +1,22 @@
+{
+  "name": "campus2career",
+  "version": "1.0.0",
+  "description": "Campus2Career — Learn. Build. Prepare. Get Hired.",
+  "scripts": {
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "start": "npm --prefix server start"
+  },
+  "keywords": [
+    "edtech",
+    "career-preparation",
+    "placement",
+    "ai-recommendations",
+    "engineering-students"
+  ],
+  "author": "Antigravity Senior Full-Stack Engineer"
+}
